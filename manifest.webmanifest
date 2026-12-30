@@ -1,0 +1,28 @@
+{
+  "id": "/xingdengji-pwa/",
+  "name": "星灯记",
+  "short_name": "星灯记",
+  "lang": "zh-CN",
+  "scope": "/xingdengji-pwa/",
+  "start_url": "/xingdengji-pwa/",
+  "display": "standalone",
+  "background_color": "#1b101d",
+  "theme_color": "#281724",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
